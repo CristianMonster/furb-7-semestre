@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(echo \"1:*)",
+      "Bash(python3 questao2.py)"
+    ]
+  }
+}

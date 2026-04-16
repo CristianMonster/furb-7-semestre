@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python knn.py)",
+      "Bash(python3 knn.py)",
+      "Bash(pip3 install:*)"
+    ]
+  }
+}

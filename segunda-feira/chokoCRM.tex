@@ -1,0 +1,112 @@
+\documentclass[portuguese]{sbcreviews-2025}
+
+\usepackage[bottom]{footmisc}
+\usepackage{url}
+
+\definecolor{engtitle}{rgb}{0.5,0.5,0.5}
+\definecolor{darkblue}{rgb}{0.0,0.0,0.0}
+\hypersetup{colorlinks,breaklinks,
+            linkcolor=darkblue,urlcolor=darkblue,
+            anchorcolor=darkblue,citecolor=darkblue}
+
+\jid{ROCS}
+\jtitle{Modelo de Projeto -- Engenharia de Software}
+\issn{}
+\doi{}
+\copyrightstatement{}
+\jyear{2025}
+
+\category{Modelo de Projeto}
+\title[ChokoCRM]{ChokoCRM: CRM Inteligente para Representantes Comerciais Integrado ao ERP da Senior Sistemas}
+\engtitle{\textcolor{engtitle}{ChokoCRM: Intelligent CRM for Sales Representatives Integrated with Senior Sistemas ERP}}
+
+\author[Rodrigues 2025]{
+\affil{\textbf{Eduarda Petzinger Rodrigues}~[{Universidade Católica de Santa Catarina}~|~{Engenharia de Software -- 7\textordmasculine{} fase}]}
+}
+
+\begin{document}
+
+\begin{frontmatter}
+
+\maketitle
+
+\begin{mail}
+Universidade Católica de Santa Catarina, Joinville, Santa Catarina, Brasil.
+\end{mail}
+
+\begin{abstract-pt}
+A Chokolaten, empresa de Pomerode/SC especializada em chocolates artesanais, enfrenta desafios no gerenciamento comercial devido ao controle manual por agenda e WhatsApp, gerando perda de informações e dificuldade no acompanhamento de clientes. Este projeto propõe o desenvolvimento de um CRM inteligente web/mobile integrado ao ERP da Senior Sistemas, com módulo de inteligência de negócios baseado em sazonalidade e datas comemorativas. A solução visa aumentar o ticket médio, a recorrência de compras e otimizar o planejamento de produção e estoque.
+\end{abstract-pt}
+
+\begin{abstract-en}
+Chokolaten, a company from Pomerode/SC specializing in artisanal chocolates, faces challenges in commercial management due to manual control via agenda and WhatsApp, leading to information loss and difficulty tracking customers. This project proposes the development of an intelligent web/mobile CRM integrated with the Senior Sistemas ERP, featuring a business intelligence module based on seasonality and commemorative dates. The solution aims to increase the average ticket, purchase recurrence, and optimize production and inventory planning.
+\end{abstract-en}
+
+\begin{pchaves}
+CRM, Representantes Comerciais, ERP, Inteligência de Negócios, Sazonalidade
+\end{pchaves}
+
+\begin{keywords}
+CRM, Sales Representatives, ERP, Business Intelligence, Seasonality
+\end{keywords}
+
+\end{frontmatter}
+
+\section{Introdução}
+
+A Chokolaten, empresa localizada em Pomerode/SC e especializada em chocolates artesanais e finos, atualmente conta com dois representantes comerciais e planeja expandir sua equipe comercial em curto prazo. Esse crescimento exige maior controle e organização das visitas, registro de conversas, recorrência de atendimento e acompanhamento de estoque de seus clientes.
+
+No modelo atual, o gerenciamento é realizado de forma manual (anotações em agenda e WhatsApp), o que gera perda de informações, dificuldade em identificar clientes inativos e acompanhar a frequência de visitas. Diante desse cenário, o projeto propõe o desenvolvimento de uma aplicação inicialmente web, com futura expansão para versão mobile, funcionando como um CRM simplificado e inteligente, voltado à realidade de representantes comerciais.
+
+Como diferencial inovador, a aplicação integrará diretamente com o ERP da Senior Sistemas (plataforma de vendas utilizada pela empresa), realizando o cruzamento automático de dados de vendas recentes e volume de compras. Além disso, contará com um módulo de inteligência de negócios que gera insights acionáveis baseados em sazonalidade, datas comemorativas (Páscoa, Dia das Mães, Dia dos Pais, Dia dos Namorados, Natal etc.) e época do ano. Esses insights irão sugerir ações comerciais aos representantes (ex.: aumentar oferta, oferecer desconto ou criar promoções) e alertarão o gestor sobre a necessidade de ajuste na produção quando o estoque estiver baixo em períodos de alta demanda. O projeto possui forte caráter extensionista, pois será desenvolvido em parceria direta com a empresa Chokolaten, com implantação e validação em campo pelos próprios representantes. Espera-se com isso, não apenas organizar o processo comercial, mas também apoiar decisões estratégicas baseadas em dados.
+
+\section{Problema de Pesquisa}
+
+Como desenvolver uma aplicação web/mobile que funcione como um CRM inteligente para representantes comerciais da Chokolaten, integrada ao ERP da Senior Sistemas, garantindo o controle eficaz das visitas recorrentes e o registro ágil das interações com clientes?
+Além disso, como utilizar o cruzamento de dados de vendas e a análise de sazonalidade para gerar insights acionáveis, reduzindo a desorganização atual e aumentando a eficiência comercial, o ticket médio, a recorrência de compras e o suporte à tomada de decisão na produção?
+
+\section{Hipótese}
+
+A implementação de um CRM intuitivo, integrado ao ERP da Senior Sistemas e com geração automática de insights baseados em histórico de vendas e sazonalidade, permitirá maior controle das visitas, melhoria no registro das informações e apoio à tomada de decisão, resultando na redução de clientes inativos, aumento da eficiência comercial, elevação do ticket médio, maior recorrência de compras e melhor planejamento de estoque e produção.
+
+\section{Objetivos}
+
+\subsection{Objetivo Geral}
+
+Desenvolver uma aplicação web/mobile como CRM inteligente para os representantes comerciais da empresa Chokolaten, localizada em Pomerode/SC, integrada ao ERP da Senior Sistemas, com módulo de inteligência de negócios capaz de gerar insights acionáveis, com o objetivo de aumentar o ticket médio, ampliar a recorrência de compras, melhorar o relacionamento comercial com os clientes e otimizar o gerenciamento de clientes, registro de visitas, cruzamento de dados de vendas e suporte à tomada de decisão em vendas e produção.
+
+\subsection{Objetivos Específicos}
+
+\begin{itemize}
+    \item Projetar e implementar interface web intuitiva e ágil para realização de check-in de visitas, com obrigatoriedade de preenchimento da descrição da conversa.
+    \item Desenvolver funcionalidade de histórico completo por cliente (data, horário, descrição e pessoa de contato).
+    \item Implementar sistema de classificação automática de clientes por cores: Verde (foi visitado e houve venda), Amarelo (visitado, porém sem venda), Laranja (15 dias sem visita) e Vermelho (mais de 30 dias sem visita).
+    \item Criar sistema de alertas/notificações para indicar a data da próxima visita com recorrência editável pelo representante (com sugestão padrão entre 15 e 30 dias), exigindo justificativa em caso de alteração do prazo.
+    \item Incluir funcionalidade de disparo de mensagem automática ao cliente para consulta de estoque mensal, com destaque para datas comemorativas.
+    \item Integrar a aplicação com o ERP da Senior Sistemas para cruzamento automático de dados de última venda, volume de compras e histórico de estoque.
+    \item Desenvolver módulo de inteligência de negócios que gere insights acionáveis baseados em sazonalidade, datas comemorativas e época do ano, sugerindo ações comerciais aos representantes e fornecendo suporte à tomada de decisão gerencial, incluindo alertas sobre ajustes necessários na produção.
+    \item Permitir visualização rápida dos dados do cliente (nome, telefone, e-mail, cargo) e múltiplos contatos quando houver mais de uma pessoa responsável.
+    \item Validar a aplicação junto aos representantes da Chokolaten por meio de testes em campo e ajustes iterativos.
+    \item Definir e acompanhar indicadores de desempenho (KPIs), como frequência de visitas, taxa de registro, conversão em vendas e redução de clientes inativos, para avaliação da efetividade da solução.
+\end{itemize}
+
+\section{Proposta de Estruturação do Texto}
+
+O trabalho final será estruturado da seguinte forma:
+
+\begin{enumerate}
+    \item Introdução
+    \item Problema de Pesquisa, Hipótese e Objetivos
+    \item Referencial Teórico
+    \item Metodologia
+    \item Análise e Levantamento de Requisitos
+    \item Projeto da Solução
+    \item Implementação
+    \item Testes e Validação
+    \item Resultados e Discussão
+    \item Conclusão
+    \item Referências Bibliográficas
+    \item Anexos
+\end{enumerate}
+
+\end{document}
